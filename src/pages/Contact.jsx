@@ -59,7 +59,7 @@ export default function Contact() {
             {/* Atelier Villa Image Frame */}
             <div style={{ borderRadius: '1.5rem', overflow: 'hidden', border: '1.5px solid rgba(198, 161, 91, 0.4)', height: '240px', boxShadow: '0 12px 30px rgba(73, 51, 38, 0.08)' }}>
               <img
-             src="/Mejora-Interiors/images/popup-villa.jpg"
+             src="/Mejora-Interiors/public/images/popup-villa.jpg"
                 alt="MeJora Atelier Residence"
                 style={{ width: '100%', height: '100%', objectFit: 'cover' }}
               />
