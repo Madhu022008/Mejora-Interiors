@@ -29,7 +29,7 @@ export default function App() {
   const [isSearchOpen, setIsSearchOpen] = useState(false);
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/Mejora-Interiors">>
       <ScrollToTop />
       <div className="site-wrapper" style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
         {/* Navigation Bar */}
