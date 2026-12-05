@@ -82,7 +82,7 @@ export default function Consultation() {
               {/* Dusk Modern Villa Picture */}
               <div style={{ position: 'relative', height: '280px', overflow: 'hidden' }}>
                 <img
-                src={`${import.meta.env.BASE_URL}public/images/popup-villa.jpg`}
+                  src="/images/popup-villa.jpg"
                   alt="MeJora Luxury Modern Villa"
                   style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                 />
